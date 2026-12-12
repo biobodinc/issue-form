@@ -17,14 +17,23 @@
 <h1 style="text-align: center; transform: translateY(140px);" >Issue Form</h1>
 <div class="form">
 <center>
-<form action="https://formspree.io/f/xnpjdlwe" method="POST" autocomplete="off" autocapitalize="off">
+<!-- replace action with your own formspree api key -->
+<form action="https://formspree.io/f/mvkrkdpj" method="POST" autocomplete="off" autocapitalize="off">
     <input required type="email" placeholder="your@email.here" name="email" oninvalid="this.setCustomValidity('Make sure you enter your email!')" oninput="this.setCustomValidity('')" autocomplete="off">
     <br>
-    <input required type="text" placeholder="Describe The Bug" name="report" oninvalid="this.setCustomValidity('No bug to fix if none is given!')" oninput="this.setCustomValidity('')" autocomplete="off">
+    <input required type="text" placeholder="What went wrong?" name="report" oninvalid="this.setCustomValidity('We want to help, but we need info to help!')" oninput="this.setCustomValidity('')" autocomplete="off">
     <br>
-    <input required type="url" placeholder="Website bug appeared? (url)" name="site" oninvalid="this.setCustomValidity('But where tho?')" oninput="this.setCustomValidity('')" autocomplete="off">
+        <select id="issue" name="issue" required>
+          <option value="">What went wrong?</option>
+          <option value="late">Crew was late</option>
+          <option value="quality">Work quality</option>
+          <option value="billing">Billing</option>
+          <option value="other">Other</option>
+        </select>
+
+    <!--<input required type="url" placeholder="Website bug appeared? (url)" name="site" oninvalid="this.setCustomValidity('But where tho?')" oninput="this.setCustomValidity('')" autocomplete="off"> -->
  <br>
-    <input required type="text" placeholder="How do you replicate the bug?" name="relicate" oninvalid="this.setCustomValidity('I don't know how you did it!')" oninput="this.setCustomValidity('')" autocomplete="off">
+    <input required type="text" placeholder="How do you replicate the bug?" name="relicate" oninvalid="this.setCustomValidity('We want to help, but we need info to help!')" oninput="this.setCustomValidity('')" autocomplete="off">
 <br>
     <label for="image-picker">
     <img src="upload-icon.png" alt="Click to upload image" id="preview-target" style="cursor: pointer; width: 45px; height: 45px; object-fit: cover;">
